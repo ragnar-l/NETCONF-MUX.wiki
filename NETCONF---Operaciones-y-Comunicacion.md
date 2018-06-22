@@ -97,3 +97,6 @@ Finaliza la sesion de un cliente NETCONF en particular. Libera todos los locks t
 **Parametros**:
 
 -   *session-id*: Sesion que se quiere finalizar.
+
+
+Fuente : https://tools.ietf.org/html/rfc6241#page-35
