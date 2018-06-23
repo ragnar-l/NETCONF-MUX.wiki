@@ -25,14 +25,14 @@ Al establecer la conexion, un primer mensaje **"hello"** es intercambiado entre 
 El protocolo NETCONF define un pequeño set de operaciones para administrar la configuracion de un dispositivo.  Las operaciones base son: 
   
   ## 1) < get >
- Devuelve la configuracion del DS running y los datos de estado.
+ Devuelve la configuracion del DS running y los datos de estado. (Devuelve todo, tanto datos de estado como de configuracion).
  
  **Parametros**: 
 
  -  *Filter*:  Parametro que identifica la porcion de datos requerida.  Si no esta presente, la operacion devuelve toda la configuracion del datastore running y todos los datos de estado.
  
  ## 2) < get-config >
- Devuelve toda o parte de informacion (datos de configuracion) de un datastore especificado.
+ Devuelve toda o parte de los datos de configuracion (unicamente, no devuelve datos de estado) de un datastore especificado. Notar que si hablamos de datastore, estamos hablando de datos de configuracion unicamente puesto que un dato de estado no se encuentra contenido por ningun datastore.
  
  **Parametros**: 
 
