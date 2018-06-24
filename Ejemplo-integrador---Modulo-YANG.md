@@ -1,4 +1,4 @@
-# Ejemplo integrador - Modulo YANG (1)
+# Ejemplo integrador - Modulo YANG
 
 Se presenta un ejemplo (modulo-plugin) integrando lo explicado anteriormente. Tiene como fin entender como se relaciona YANG con NETCONF y la relacion de SYSREPO con los plugins/aplicaciones.
 
