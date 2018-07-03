@@ -33,7 +33,7 @@ $ make install
 Se le indica el compilador a usar (CC y CXX) y con el flag -DCMAKE_INSTALL_PREFIX indicamos el path donde se instalara la libreria.
 
 ## Protocol Buffers
-Luego hay que compilar el protocol buffer de google, esta herramienta no va a parar a /niosapp sino que lo hara a /niosutils.
+Luego hay que compilar el protocol buffer de google, esta herramienta no va a parar a /niosapp sino que lo hara a /niosutils. Primero compilamos normalmente para x86, sin especificar ningun directorio en especial.
 
 ```
 # apt-get install autoconf libtool
@@ -46,7 +46,7 @@ $ sudo make install
 $ sudo ldconfig
 $ make distclean
 ```
- Dicha herramienta hay que compilarla 2 veces, la primera para x86 y una segunda vez para la arquitectura deseada. Para ello, luego del make distclean realizamos:
+ Esta herramienta requiere compilarla 2 veces, la primera para x86 y una segunda vez para la arquitectura deseada. Para ello, luego del make distclean realizamos:
  
  ```
 $ ./configure --host=nios2-linux CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ --with-protoc=/usr/local/bin/protoc --prefix=/home/osboxes/niosutils   
