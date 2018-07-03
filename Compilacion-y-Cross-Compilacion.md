@@ -54,5 +54,44 @@ $ make
 $ make install
 ```
 
+> **NOTA:** Esta herramienta no es de utilidad para la ejecucion de sysrepo pero si para la compilacion de la herramienta protocol buffer-c. No se como especificar al protocol buffer C para que se compile usando el protocol buffer que se encuentra en la carpeta /niosutils (El cual se encuentra compilado para nios2). La solucion que encontre fue hacer un respaldo de lo que se encuentre en /usr/local y reemplazarlo por el contenido de /home/user/niosutils, de la siguiente forma:
+> 
+> 
+> $ sudo cp -R -f /usr/local/* /home/respaldo 
+> $ sudo cp -R -f /home/user/niosutils/* /usr/local/
+
+ 
 ## Protocol Buffer - C
+
 Esta herramienta tendra como directorio destino de instalacion /niosapp. Para compilar hacemos:
+ ```
+$ git clone https://github.com/protobuf-c/protobuf-c.git
+$ cd protobuf-c
+$ ./autogen.sh
+$ ./configure --host=nios2-linux CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ --prefix=/home/osboxes/niosapp
+$ make
+$ make install
+ ```
+
+## Libredblack
+
+```
+$ git clone https://github.com/sysrepo/libredblack.git
+$ cd libredblack
+$ ./configure --host=nios2-linux CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ --prefix=/home/osboxes/niosapp
+$ make
+$ make install
+```
+
+> **NOTA**: con el flag  "--host=nios2-linux" tira errores, la unica solucion que encontre fue cambiar ese flag por cualquier otra arquitectura (ARM, por ejemplo) y pudo compilar usando el mismo compilador. No se que inconvenientes tendra. El comando valido entonces resulta:
+> 
+> $ ./configure --host=arm CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ --prefix=/home/osboxes/niosapp
+
+## libev-4.24
+```
+$ cd libev-4.24
+$ ./autogen.sh
+$ ./configure --host=nios2-linux CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ --prefix=/home/osboxes/niosapp
+$ make
+$ make install
+```
