@@ -10,4 +10,4 @@ Este espacio se ira actualizando a medida que se vayan comprendiendo los temas a
 5. [Ejemplo integrador - Instalacion/configuracion del modulo](https://github.com/ragnar-l/NETCONF-MUX/wiki/Ejemplo-integrador---Instalacion-configuracion-del-modulo)
 
 -----------------------------
-[Compilacion y Cross Compilacion](https://github.com/ragnar-l/NETCONF-MUX/wiki/Compilacion-y-Cross-Compilacion)
+[Compilacion - NIOS](https://github.com/ragnar-l/NETCONF-MUX/wiki/Compilacion-y-Cross-Compilacion)
