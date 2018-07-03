@@ -119,7 +119,7 @@ $ make
 $ sudo make install
 ```
 
-> **NOTA 1** Si tira algunos errores de compilacion, es porque hay que tocar el archivo CMakeList.txt. El que tengo en la funda funciona, lo tengo que agregar aca y eso seria todo.
+> **NOTA 1** Si tira algunos errores de compilacion, es porque hay que tocar el archivo CMakeList.txt. Reemplazar por este https://github.com/ragnar-l/NETCONF-MUX/blob/master/CMakeLists.txt
 
 
 > **NOTA 2** Cuando traté de compilar las librerias desde los repos de git (o sea, con las versiones actualizadas de cada liberia) me tiraba errores, incluso en la compilacion normal. Conviene utilizar el repo que arme (https://github.com/ragnar-l/Fulgacion) y compilar las librerias desde ahi. Las librerias pueden encontrarse en el directorio Fulgacion/sysrepo/libsaux/.
