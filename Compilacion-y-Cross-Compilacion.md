@@ -95,3 +95,16 @@ $ ./configure --host=nios2-linux CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ 
 $ make
 $ make install
 ```
+
+# Building sysrepo
+
+Una vez compilado todas las herramientas anteriores, compilamos sysrepo.
+
+
+```
+$ cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/home/osboxes/niosapp ..
+$ make
+$ sudo make install
+```
+
+> **NOTA** Si tira algunos errores de compilacion, es porque hay que tocar el archivo CMakeList.txt. El que tengo en la funda funciona, lo tengo que agregar aca y eso seria todo.
