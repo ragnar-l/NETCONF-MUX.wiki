@@ -22,7 +22,7 @@ Ademas, debemos contar con el compilador y agregarlo al bash de la siguiente for
 Lo primero es cross compilar el pcre, libreria que utiliza LIBYANG.
 
 ```
-$ wget http://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.42.zip
+$ wget ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.42.zip
 $ cd pcre
 $ mkdir build
 $ cd build
@@ -31,6 +31,16 @@ $ make
 $ make install
  ```   
 Se le indica el compilador a usar (CC y CXX) y con el flag -DCMAKE_INSTALL_PREFIX indicamos el path donde se instalara la libreria.
+
+Luego, hay que compilar libyang.
+
+```
+$ git clone https://github.com/CESNET/libyang.git
+$ cd libyang; mkdir build; cd build
+$ CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ cmake -DCMAKE_INSTALL_PREFIX=/home/osboxes/niosapp ..
+$ make
+$ make install
+```
 
 ## Protocol Buffers
 Luego hay que compilar el protocol buffer de google, esta herramienta no va a parar a /niosapp sino que lo hara a /niosutils. Primero compilamos normalmente para x86, sin especificar ningun directorio en especial.
