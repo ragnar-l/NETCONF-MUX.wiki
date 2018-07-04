@@ -114,7 +114,7 @@ Una vez compilado todas las herramientas anteriores, compilamos sysrepo.
 ```
 $ mkdir nbuild
 $ cd nbuild
-$ cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/home/osboxes/niosapp ..
+$ CC=nios2-linux-gnu-gcc CXX=nios2-linux-gnu-g++ cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/home/osboxes/niosapp ..
 $ make
 $ sudo make install
 ```
