@@ -26,7 +26,7 @@ $ wget ftp://ftp.csx.cam.ac.uk/pub/software/programming/pcre/pcre-8.42.zip
 $ cd pcre
 $ mkdir build
 $ cd build
-$ CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ cmake -DCMAKE_INSTALL_PREFIX=/home/osboxes/armapps ..
+$ CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ cmake -DCMAKE_INSTALL_PREFIX=~/armapps ..
 $ make
 $ make install
  ```   
@@ -37,7 +37,7 @@ Luego, hay que compilar libyang.
 ```
 $ git clone https://github.com/CESNET/libyang.git
 $ cd libyang; mkdir build; cd build
-$ CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ cmake -DCMAKE_INSTALL_PREFIX=/home/osboxes/armapps ..
+$ CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ cmake -DCMAKE_INSTALL_PREFIX=~/armapps ..
 $ make
 $ make install
 ```
@@ -59,7 +59,7 @@ $ make distclean
  Esta herramienta requiere compilarla 2 veces, la primera para x86 y una segunda vez para la arquitectura deseada. Para ello, luego del make distclean realizamos:
  
  ```
-$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --with-protoc=/usr/local/bin/protoc --prefix=/home/osboxes/armutils   
+$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --with-protoc=/usr/local/bin/protoc --prefix=~/armutils   
 $ make    
 $ make install
 ```
@@ -78,7 +78,7 @@ Esta herramienta tendra como directorio destino de instalacion /armapps. Para co
 $ git clone https://github.com/protobuf-c/protobuf-c.git
 $ cd protobuf-c
 $ ./autogen.sh
-$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=/home/osboxes/armapps
+$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=~/armapps
 $ make
 $ make install
  ```
@@ -88,20 +88,20 @@ $ make install
 ```
 $ git clone https://github.com/sysrepo/libredblack.git
 $ cd libredblack
-$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=/home/osboxes/armapps
+$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=~/armapps
 $ make
 $ make install
 ```
 
 > **NOTA**: con el flag  "--host=arm-linux-gnu" tira errores, la unica solucion que encontre fue cambiar ese flag por cualquier otra arquitectura (ARM, por ejemplo) y pudo compilar usando el mismo compilador. No se que inconvenientes tendra. El comando valido entonces resulta:
 > 
-> $ ./configure --host=arm CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=/home/osboxes/armapps
+> $ ./configure --host=arm CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=~/armapps
 
 ## libev-4.24
 ```
 $ cd libev-4.24
 $ ./autogen.sh
-$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=/home/osboxes/armapps
+$ ./configure --host=arm-linux-gnu CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ --prefix=~/armapps
 $ make
 $ make install
 ```
@@ -114,7 +114,7 @@ Una vez compilado todas las herramientas anteriores, compilamos sysrepo.
 ```
 $ mkdir nbuild
 $ cd nbuild
-$ CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/home/osboxes/armapps ..
+$ CC=arm-linux-gnueabihf-gcc CXX=arm-linux-gnueabihf-g++ cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=~/armapps ..
 $ make
 $ sudo make install
 ```
