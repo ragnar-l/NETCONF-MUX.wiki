@@ -11,5 +11,5 @@ Este espacio se ira actualizando a medida que se vayan comprendiendo los temas a
 
 -----------------------------
 1. [Compilacion - NIOS](https://github.com/ragnar-l/NETCONF-MUX/wiki/Compilacion-y-Cross-Compilacion)
-2. Compilacion - ARM **(x)**
+2. [Compilacion - ARM](https://github.com/ragnar-l/NETCONF-MUX/wiki/Cross-Compilacion-(ARM))  
 3. Compilacion - x86_64 **(x)**
