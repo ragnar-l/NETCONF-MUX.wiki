@@ -1,5 +1,9 @@
 # Compilacion y Cross Compilacion (ARM)
 
+> Importante usar el compilador https://github.com/raspberrypi/tools/tree/master/arm-bcm2708/arm-rpi-4.9.3-linux-gnueabihf 
+
+> Ademas, hay que instalar lib32z1.
+
 ## Cross Compile
 Requiere un entorno donde no se haya instalado sysrepo con anterioridad o de lo contrario eliminar cualquier libreria relacionada a sysrepo. Para el ejemplo, partimos de un SO Linux limpio.
 
